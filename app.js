@@ -404,7 +404,7 @@ function initializeChat() {
                 
                 // Simulate bot response based on message content
                 setTimeout(() => {
-                    let botResponse = "Thank you for your message! Our counselors will get back to you shortly. You can also call us at +91 98765 43210 for immediate assistance.";
+                    let botResponse = "Thank you for your message! Our expert counselors will get back to you shortly. Or You can also call us at +91 93982 44857 for immediate assistance.";
                     
                     if (message.toLowerCase().includes('visa')) {
                         botResponse = "For visa-related queries, we have a 99% success rate. Our visa experts can guide you through the entire process. Would you like to book a consultation?";
